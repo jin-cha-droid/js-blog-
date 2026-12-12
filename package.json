@@ -22,9 +22,6 @@
     "build": "cross-env BUILD_MODE=true next build",
     "start": "next start",
     "export": "cross-env BUILD_MODE=true EXPORT=true next build && next-sitemap --config next-sitemap.config.js",
-    "cf:build": "yarn build && opennextjs-cloudflare build",
-    "cf:deploy": "opennextjs-cloudflare deploy",
-    "cf:preview": "yarn cf:build && opennextjs-cloudflare preview",
     "version": "echo $npm_package_version",
     "lint": "next lint",
     "type-check": "tsc --noEmit",
@@ -66,7 +63,6 @@
     "@ai-sdk/google": "^4.0.99",
     "@ai-sdk/vue": "^4.0.143",
     "@netlify/plugin-nextjs": "^5.16.2",
-    "@opennextjs/cloudflare": "^1.21.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^14.1.2",
     "@testing-library/user-event": "^14.6.8",
@@ -75,7 +71,6 @@
     "@waline/client": "^3.16.1",
     "ai": "^7.0.19",
     "autoprefixer": "^10.6.1",
-    "cross-env": "^7.0.3",
     "highlight.js": "^11.12.0",
     "next-sitemap": "^1.9.12",
     "postcss": "^8.5.29",
@@ -83,8 +78,7 @@
     "tailwindcss": "^3.4.19",
     "typescript": "5.9.3",
     "vitepress": "^1.6.3",
-    "vitepress-chat": "^0.0.5",
-    "wrangler": "^4.160.1"
+    "vitepress-chat": "^0.0.5"
   },
   "resolutions": {
     "axios": ">=0.21.1",
